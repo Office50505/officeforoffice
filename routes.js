@@ -1,6 +1,7 @@
 import{residences}from'./residences.js';
 
 const routeViews=[...document.querySelectorAll('.route-view')];
+routeViews.forEach(view=>view.setAttribute('data-lenis-prevent',''));
 const main=document.querySelector('main'),wipe=document.querySelector('.route-wipe');
 const apartmentsView=document.querySelector('.apartments-view'),detailView=document.querySelector('.detail-view');
 let homeScroll=0,selectedResidence=residences[0];
