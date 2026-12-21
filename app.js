@@ -9,9 +9,9 @@ gsap.fromTo('.circle',{scale:.18,yPercent:48},{scale:1,yPercent:0,ease:'era',scr
 const galleryRoot=document.querySelector('.gallery');
 const galleryTitle=galleryRoot.querySelector('h2'),galleryFigure=galleryRoot.querySelector('figure'),galleryMeta=galleryRoot.querySelectorAll('.pager,.gallery p,.gallery strong');
 const galleryData=[
-  {image:'/assets/era/reason-location-card.webp',alt:'Mediterranean terrace overlooking the coast',title:'Real-Life Location',copy:'Nestled between pristine beaches, world-class golf courses and exclusive wellness clubs, ERA Residence offers a rare balance of seclusion and seamless access to the finest Mediterranean lifestyle.'},
-  {image:'/assets/era/reason-stay-card.webp',alt:'ERA Residence terrace framed by Mediterranean planting',title:'Built to stay',copy:"Drawing on the spirit of Marbella's golden age, the design blends modern architecture with natural materials, lush landscaping and thoughtfully crafted spaces."},
-  {image:'/assets/era/reason-boutique-card.webp',alt:'Private residential garden at ERA Residence',title:'Boutique concept',copy:'A boutique gated community of 25 residences on Costa del Sol, designed around privacy, wellbeing and timeless Mediterranean living.'}
+  {image:'/assets/era/reason-location-card.webp',alt:'Mediterranean terrace overlooking the coast',title:'Real-Life Location',copy:'Nestled between pristine beaches, world-class golf courses and exclusive wellness clubs, Solenne Residences offers a rare balance of seclusion and seamless access to the finest Mediterranean lifestyle.'},
+  {image:'/assets/era/reason-stay-card.webp',alt:'Solenne Residences terrace framed by Mediterranean planting',title:'Built to stay',copy:"Drawing on the spirit of Marbella's golden age, the design blends modern architecture with natural materials, lush landscaping and thoughtfully crafted spaces."},
+  {image:'/assets/era/reason-boutique-card.webp',alt:'Private residential garden at Solenne Residences',title:'Boutique concept',copy:'A boutique gated community of 25 residences on Costa del Sol, designed around privacy, wellbeing and timeless Mediterranean living.'}
 ];
 let galleryIndex=0;
 function renderGallery(next,animate=true){
