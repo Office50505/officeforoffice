@@ -62,7 +62,7 @@ button{font:inherit;color:inherit}
 .apartments-head>span{text-transform:uppercase;font-size:9px;letter-spacing:.16em}
 .apartments-head h1{margin:4vh 0 0!important;font-size:12.7vw!important;line-height:.7!important}
 .apartments-head em{position:absolute;right:2vw;top:10vh;font:6vw var(--s);transform:rotate(-12deg)}
-.filters{position:sticky;top:0;z-index:3;background:rgba(244,243,234,.94);backdrop-filter:blur(10px);padding:0!important;border:1px solid #c9ced5!important;display:grid!important;grid-template-columns:repeat(3,1fr) auto}
+.filters{position:relative;z-index:3;background:rgba(244,243,234,.94);backdrop-filter:blur(10px);padding:0!important;border:1px solid #c9ced5!important;display:grid!important;grid-template-columns:repeat(3,1fr) auto}
 .filters button{border:0;border-right:1px solid #c9ced5;background:none;padding:20px 24px;text-align:left;text-transform:uppercase;font-size:9px;letter-spacing:.12em;cursor:pointer}
 .filters button b{display:block;margin-top:8px;font-size:12px;letter-spacing:0}.filters .filter-reset{border-right:0;text-align:center}
 .apartment-grid{margin-top:32px!important;background:#c9ced5!important;gap:1px!important}
@@ -105,7 +105,7 @@ button{font:inherit;color:inherit}
 .cta>a{display:block;color:inherit;text-decoration:none}.cta span a{display:block;color:inherit;text-decoration:none}.cta span a+ a{margin-top:2px}
 .route-wipe{transition-duration:.45s!important}
 .route-home{z-index:8!important;top:14px!important;left:4vw!important;background:var(--cream)!important;padding:12px 14px!important}
-.filters{top:56px!important;z-index:6!important}
+.filters{top:auto!important;z-index:6!important}
 .filters label{display:block;border-right:1px solid #c9ced5;padding:16px 22px;text-transform:uppercase;font-size:9px;letter-spacing:.12em}
 .filters label span{display:block;margin-bottom:7px}.filters select{width:100%;border:0;background:transparent;color:inherit;font:700 12px/1.2 var(--b);text-transform:uppercase;outline-offset:5px;cursor:pointer}
 .filters-toggle{display:none}.results-count{margin:24px 0 -14px;text-align:right;text-transform:uppercase;font:700 9px/1 var(--b);letter-spacing:.12em}
@@ -122,8 +122,8 @@ button{font:inherit;color:inherit}
 .manifest>p{top:10vh}.architecture h2{top:2vh}.footer-bottom a{color:inherit;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.45)}
 @media(max-width:800px){
  .cta span{font-size:7px!important}.type-slide h2{bottom:4vh!important}.type-slide .stats{bottom:12vh!important}
- .filters-toggle{position:sticky;top:56px;z-index:7;width:100%;height:62px;border:1px solid #c9ced5;background:rgba(244,243,234,.97);backdrop-filter:blur(10px);padding:0 18px;display:flex;align-items:center;justify-content:space-between;text-align:left;text-transform:uppercase;font:700 9px/1.2 var(--b);letter-spacing:.12em}.filters-toggle b{font-size:9px;letter-spacing:0;text-align:right}
- .filters{display:none!important;top:118px!important;grid-template-columns:1fr!important}.apartments-view.filters-open .filters{display:grid!important}.filters label{border-right:0;border-bottom:1px solid #c9ced5}.filters .filter-reset{min-height:48px;border:0!important;text-align:left!important;padding-left:22px!important}
+ .filters-toggle{position:relative;z-index:7;width:100%;height:62px;border:1px solid #c9ced5;background:rgba(244,243,234,.97);backdrop-filter:blur(10px);padding:0 18px;display:flex;align-items:center;justify-content:space-between;text-align:left;text-transform:uppercase;font:700 9px/1.2 var(--b);letter-spacing:.12em}.filters-toggle b{font-size:9px;letter-spacing:0;text-align:right}
+ .filters{display:none!important;top:auto!important;grid-template-columns:1fr!important}.apartments-view.filters-open .filters{display:grid!important}.filters label{border-right:0;border-bottom:1px solid #c9ced5}.filters .filter-reset{min-height:48px;border:0!important;text-align:left!important;padding-left:22px!important}
  .results-count{margin-top:16px}.apartment-grid .apartment-card{min-height:65vh}
  .request-dialog form{padding:48px 24px 28px}.request-dialog h2{font-size:42px}
  .exact-plans.expanded{inset:8px;padding:18px}.exact-plans.expanded figure{height:calc(100vh - 36px)}
