@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 680">
+  <g fill="none" stroke="#172241" stroke-width="4" stroke-linejoin="round">
+    <path d="M80 80h840v520H80z"/><path d="M80 395h840M355 80v520M675 80v315"/>
+    <path d="M355 250h320M510 80v170M675 250h245M510 395v205M760 395v205"/>
+    <path d="M355 410a86 86 0 0 1 86 86M675 266a76 76 0 0 1 76 76M760 410a70 70 0 0 1 70 70" stroke-width="2"/>
+    <path d="M106 111h220v254H106zM385 111h94v108h-94zM540 111h105v108H540zM705 111h185v110H705z" stroke-width="2"/>
+    <path d="M120 430h190v130H120zM395 455h80v100h-80zM545 440h95v120h-95zM790 430h100v130H790z" stroke-width="2"/>
+  </g>
+  <g fill="#172241" font-family="Arial,sans-serif" font-size="16" letter-spacing="3" text-anchor="middle">
+    <text x="217" y="385">LIVING / DINING</text><text x="515" y="375">KITCHEN</text><text x="797" y="375">BEDROOM 01</text>
+    <text x="217" y="586">TERRACE</text><text x="515" y="586">BATH</text><text x="717" y="586">BEDROOM 02</text><text x="850" y="586">SUITE</text>
+  </g>
+</svg>
